@@ -216,3 +216,10 @@ oom-*
 timeout-*
 fuzz_corpus
 run.out
+
+# AI tool local files
+.claude/
+.cursor/
+.aider*
+.copilot/
+AI/*.local.md
